@@ -1,0 +1,1 @@
+console.log("AllamTechno WebApp Loaded");
